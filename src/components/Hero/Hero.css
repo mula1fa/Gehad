@@ -1,0 +1,96 @@
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* التعديل الأساسي هنا:
+      نحسب ارتفاع الشاشة الكامل (100vh) ونطرح منه ارتفاع الهيدر.
+      افترضت أن ارتفاع الهيدر 80px، يمكنك تغيير هذا الرقم ليناسب تصميمك.
+    */
+    min-height: calc(100vh - 80px); 
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.hero-logo {
+    width: 188px;
+    height: 188px;
+    margin-bottom: 30px;
+}
+.hero-section h1 {
+    font-size: 80px;
+    font-weight: 500;
+    margin: 0;
+    text-shadow: 0 4px 10px rgb(0 0 0 / 30%);
+    line-height: 1.2;
+}
+.hero-section .subtitle {
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255 255 255 / 90%);
+    margin-top: 26px;
+    margin-bottom: 26px;
+    max-width: 750px;
+}
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+}
+.btn {
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.btn-primary {
+    background-color: #ffffff;
+    color: #0c2a4d;
+    box-shadow: 0 4px 15px rgb(0 0 0 / 20%);
+}
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgb(0 0 0 / 25%);
+}
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+.btn-secondary:hover {
+    background-color: #ffffff;
+    color: #0c2a4d;
+}
+
+
+.intro-section {
+    margin-top: 50px;
+    text-align: center;
+}
+.intro-section p {
+    font-size: 20px;
+    font-weight: 700;
+    opacity: 0.6;
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 950px;
+}
+
+
+.fog-transition {
+    height: 150px;
+    background: linear-gradient(to bottom, 
+        transparent 0%, 
+        rgba(0, 0, 0, 0.1) 20%,
+        rgba(0, 0, 0, 0.3) 40%,
+        rgba(0, 0, 0, 0.6) 60%,
+        rgba(0, 0, 0, 0.8) 80%,
+        rgba(0, 0, 0, 1) 100%
+    );
+    position: relative;
+    z-index: 1;
+    margin-top: -150px;
+}

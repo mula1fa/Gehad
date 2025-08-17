@@ -1,0 +1,207 @@
+/* --- قسم آراء المتعاملين --- */
+.testimonials-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #000;
+  padding: 50px 20px;
+  font-family: 'Noto Kufi Arabic', sans-serif;
+  direction: rtl;
+}
+
+/* إصلاحات للنسخة الإنجليزية */
+html[lang="en"] .testimonials-section {
+  direction: ltr;
+}
+
+html[lang="en"] .testimonials-header {
+  text-align: center;
+}
+
+html[lang="en"] .testimonial-card {
+  text-align: left;
+}
+
+html[lang="ar"] .testimonial-card {
+  text-align: right;
+}
+
+/* --- الحاوية الزجاجية الرئيسية --- */
+.glass-container {
+  width: 100%;
+  max-width: 1559px;
+  min-height: 977px;
+  background: rgba(30, 30, 30, 0.7);
+  border-radius: 55px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+/* --- عنوان القسم --- */
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.testimonials-header h1 {
+  font-size: 56px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.testimonials-header p {
+  font-size: 20px;
+  color: #a0a0a0;
+  max-width: 600px;
+}
+
+/* --- شبكة الكروت --- */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+  /* تم التحديث ليناسب الحجم الجديد */
+  max-width: 1440px; /* 705px + 30px gap + 705px */
+}
+
+/* --- كارت الرأي الواحد --- */
+.testimonial-card {
+  width: 705px; /* << تم التحديث هنا */
+  height: 370px;
+  background: rgba(44, 44, 46, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 55px; /* << تم التحديث هنا */
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.card-header-info h3 {
+  font-size: 22px;
+  margin: 0;
+  color: #fff;
+}
+
+.card-header-info span {
+  font-size: 16px;
+  color: #a0a0a0;
+}
+
+.card-body {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #dcdcdc;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.card-rating {
+  display: flex;
+  gap: 8px;
+  justify-content: center; /* توسيط النجوم */
+}
+
+.card-rating img {
+  width: 24px;
+  height: 24px;
+}
+
+/* --- الفوتر --- */
+.service-footer {
+  position: absolute;
+  right: 70px;
+  bottom: 20px; /* تنزيل الشعار */
+}
+
+.provider-logo {
+  height: 75px;
+}
+
+/* --- أزرار الإجراءات --- */
+.action-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.action-buttons button {
+  padding: 18px 35px;
+  font-size: 18px;
+  font-family: inherit;
+  font-weight: 500;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.action-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: #007aff;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #f2f2f7;
+  color: #007aff;
+}
+
+/* --- تصميم متجاوب للشاشات الصغيرة --- */
+@media (max-width: 1500px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 705px;
+  }
+  .glass-container {
+    justify-content: center;
+    min-height: auto;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 576px) {
+  .testimonials-header h1 {
+    font-size: 40px;
+  }
+  .action-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  .action-buttons button {
+    width: 100%;
+  }
+}

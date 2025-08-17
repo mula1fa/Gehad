@@ -1,0 +1,200 @@
+/* --- الإعدادات العامة للفوتر --- */
+.footer-figma {
+    background-color: #000000;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: "Noto Kufi Arabic", "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 150px; /* المسافة بين العمودين الرئيسيين */
+    padding: 48px 64px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    direction: rtl;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- التغيير: إضافة تأثير التوهج --- */
+.footer-figma::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150%;
+    height: 100%;
+    background: radial-gradient(
+        ellipse at top,
+        rgba(255, 255, 255, 0.05) 0%,
+        rgba(255, 255, 255, 0) 50%
+    );
+    pointer-events: none;
+}
+
+/* --- الأعمدة الرئيسية --- */
+.footer-left-column, .footer-right-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-left-column {
+    gap: 64px; /* المسافة بين أقسام العمود الأيسر */
+}
+
+.footer-right-column {
+    justify-content: space-between; /* لدفع قسم الخصوصية للأسفل */
+}
+
+/* --- حاويات جديدة لتنسيق قسم التواصل --- */
+.contact-details-row {
+    display: flex;
+    gap: 96px;
+}
+
+.social-sections-row {
+    display: flex;
+    gap: 96px;
+}
+
+/* --- التنسيقات العامة للأقسام --- */
+.footer-section h3 {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    font-weight: 400; /* Regular */
+    line-height: 18px;
+    margin: 0 0 24px 0;
+}
+
+.footer-section p, .footer-section a {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 300; /* Light */
+    line-height: 19.6px;
+    text-decoration: none;
+    margin: 0;
+}
+
+/* --- أيقونات التواصل الاجتماعي --- */
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-item {
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.icon-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.icon-item img {
+    height: 18px;
+    width: auto;
+    filter: invert(80%);
+}
+
+/* --- قسم الموقع --- */
+.location-section p {
+    max-width: 324px;
+}
+
+/* --- القسم السفلي (حقوق النشر واللغة) --- */
+.footer-bottom-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+}
+
+.lang-selector {
+    display: flex;
+    gap: 32px;
+    font-weight: 500; /* Medium */
+}
+
+/* --- العمود الأيمن (الروابط) --- */
+.links-container {
+    display: flex;
+    gap: 96px;
+}
+
+.links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.privacy-section .links-list a {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* إصلاحات للنسخة الإنجليزية */
+html[lang="en"] .links-list {
+    text-align: left;
+}
+
+html[lang="en"] .links-container {
+    flex-direction: row;
+}
+
+html[lang="en"] .footer-figma {
+    direction: ltr;
+}
+
+html[lang="en"] .contact-info {
+    text-align: left;
+}
+
+/* إصلاحات للنسخة العربية */
+html[lang="ar"] .links-list {
+    text-align: right;
+}
+
+html[lang="ar"] .links-container {
+    flex-direction: row;
+}
+
+html[lang="ar"] .footer-figma {
+    direction: rtl;
+}
+
+html[lang="ar"] .contact-info {
+    text-align: right;
+}
+
+/* --- تصميم متجاوب --- */
+@media (max-width: 1200px) {
+    .footer-figma {
+        flex-direction: column-reverse; /* عكس الترتيب في الشاشات الصغيرة */
+        gap: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-figma {
+        padding: 32px;
+        gap: 32px;
+    }
+    .contact-details-row, .social-sections-row, .links-container {
+        flex-direction: column;
+        gap: 32px;
+    }
+    .footer-bottom-section {
+        flex-direction: column-reverse;
+        gap: 16px;
+    }
+}

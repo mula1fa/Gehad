@@ -1,0 +1,157 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap');
+
+
+.features-section {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 0;
+  font-family: 'Noto Kufi Arabic', sans-serif;
+  direction: rtl;
+  overflow-x: hidden;
+}
+
+/* إصلاحات للنسخة الإنجليزية */
+html[lang="en"] .features-section {
+  direction: ltr;
+}
+
+html[lang="en"] .feature-item {
+  flex-direction: row;
+}
+
+html[lang="en"] .feature-item-reverse {
+  flex-direction: row-reverse;
+}
+
+html[lang="en"] .feature-item-text {
+  text-align: left;
+}
+
+.container {
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.section-title {
+  text-align: center;
+  font-size: 3.5rem;
+  margin-bottom: 80px;
+  font-weight: 500;
+}
+
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 70px;
+  flex-direction: row-reverse;
+}
+
+
+.feature-item-reverse {
+  flex-direction: row;
+}
+
+.feature-item-image {
+
+  flex-shrink: 0;
+}
+
+.feature-item-text {
+  flex: 1;
+}
+
+
+.feature-item:nth-child(1) .feature-item-image {
+  flex-basis: 684.05px;
+  height: 684.05px;
+}
+
+
+.feature-item:nth-child(2) .feature-item-image {
+  flex-basis: 448.41px;
+  height: 448.41px;
+}
+
+
+.feature-item:nth-child(3) .feature-item-image {
+  flex-basis: 513.95px;
+  height: 513.95px;
+}
+
+
+
+.feature-item-image img {
+  width: 100%;
+  height: 100%; 
+  display: block;
+  object-fit: contain; 
+}
+
+
+.feature-item-text {
+  text-align: right;
+}
+
+/* إصلاحات للنسخة العربية */
+html[lang="ar"] .feature-item-text {
+  text-align: right;
+}
+
+.feature-item-text h3 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.feature-item-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #ccc;
+  max-width: 500px;
+  font-weight: 400;
+}
+
+
+@media (max-width: 1200px) {
+  .feature-item,
+  .feature-item-reverse {
+    flex-direction: column;
+  }
+
+  .feature-item-text {
+    text-align: center;
+  }
+  
+  .feature-item-image {
+      margin-bottom: 30px;
+      width: 100%;
+      height: auto; 
+  }
+
+
+  .feature-item:nth-child(1) .feature-item-image { max-width: 684.05px; }
+  .feature-item:nth-child(2) .feature-item-image { max-width: 448.41px; }
+  .feature-item:nth-child(3) .feature-item-image { max-width: 513.95px; }
+
+
+  .feature-item-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+  }
+  
+  .feature-item-text h3 {
+    font-size: 1.8rem;
+  }
+}
